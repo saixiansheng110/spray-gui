@@ -12,7 +12,7 @@ require (
 	github.com/chainreactors/utils v0.0.0-20260704034630-ef809fae5725
 	github.com/chainreactors/utils/parsers v0.0.2
 	github.com/chainreactors/words v0.0.0-20260520145736-270600e60fb4
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/expr-lang/expr v1.16.9
 	github.com/gookit/config/v2 v2.2.5
 	github.com/imroc/req/v3 v3.57.0
